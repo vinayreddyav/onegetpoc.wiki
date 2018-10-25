@@ -10,7 +10,9 @@ This will start notepad and open your powershell profile. If the file doesn’t 
 Add these lines to the profile script:
 
 [system.net.webrequest]::defaultwebproxy = new-object system.net.webproxy('http://YourProxyHostNameGoesHere:ProxyPortGoesHere')
+
 [system.net.webrequest]::defaultwebproxy.credentials = [System.Net.CredentialCache]::DefaultNetworkCredentials
+
 [system.net.webrequest]::defaultwebproxy.BypassProxyOnLocal = $true
 
 Save, close and restart powershell (or execute the profile script with iex $PROFILE).
