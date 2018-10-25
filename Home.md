@@ -2,7 +2,9 @@ Welcome to the onegetpoc wiki!
 
 * open powershell as admin 
 * need to configure your default proxy settings in your powershell profile. Start powershell and run the following
+
 notepad $PROFILE
+
 This will start notepad and open your powershell profile. If the file doesn’t exist, Notepad will prompt you to create it.
 
 Add these lines to the profile script:
