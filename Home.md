@@ -23,6 +23,7 @@ Register-PSRepository -Default
 If you query the registered repositories, you will now see the default PsRepository:
 
 Get-PSRepository
+
  
 Name                      InstallationPolicy   SourceLocation
 ----                      ------------------   --------------
